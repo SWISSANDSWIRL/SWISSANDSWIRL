@@ -117,7 +117,7 @@ https://pixelenx.atabook.org/
 </details>
 
 ╔═══════ ೋღ ✦ ღೋ ═══════╗
-𝐌𝐘 𝐁𝐈𝐀𝐒𝐄𝐃 𝐒𝐌𝐆𝟒 / 𝐂𝐀𝐕 𝐂𝐇𝐀𝐑𝐀𝐂𝐓𝐄𝐑𝐒 !! 
+𝐌𝐘𝐁𝐈𝐀𝐒𝐄𝐃 𝐒𝐌𝐆𝟒 / 𝐂𝐀𝐕 𝐂𝐇𝐀𝐑𝐀𝐂𝐓𝐄𝐑𝐒 !! 
 (𝙢𝙤𝙧𝙚 𝙬𝙞𝙡𝙡 𝙘𝙤𝙢𝙚 𝙨𝙤𝙤𝙣) 
  <img  width="736" height="699" alt="fbc128d90b3966c13b74dd79877610a8" src="https://github.com/user-attachments/assets/9e6ee1cd-e3d3-4f7a-bbd0-d917a08339f8" />
 
