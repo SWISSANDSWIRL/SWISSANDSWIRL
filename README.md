@@ -4,20 +4,17 @@
 <div align="center"><br><br>𝐍𝐨𝐰 𝐥𝐨𝐚𝐝𝐢𝐧𝐠. . .
 
 <br><br>↷✦; w e l c o m e ❞
-
+<br><br>
 
 <div align="center">ᴠᴏʟᴜᴍᴇ : 
 ▮▮▮▮▮▮▯▯▯
-
-
+  
 <br><br>
 
 <div align="center">ᴄʟɪᴄᴋ ᴛʜᴇ ᴜɴᴅᴇʀʟɪɴᴇᴅ ᴛᴇxᴛs
 <br> <br>
 <div align="center">↠ⁿᵉˣᵗ ˢᵒⁿᵍ ↺ ʳᵉᵖᵉᵃᵗ ⊜ ᵖᵃᵘˢᵉ
 <br><br>
-<div align="center">➴➵➶➴➵➶➴➵➶➴➵➶➴➵➶➴➵
-
 <br>
 
 
