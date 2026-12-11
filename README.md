@@ -31,7 +31,7 @@
 Born and raised in Philippines 🇵🇭 
 Mabuhay! 
 
-I like making friends, thru online especially! But my weakness is that I barely know how to communicate... mostly I would keep quiet until sum1 interacts with me. I'm very friendly, and I get along easily! I would chat all day just to keep you company! (*ˊᗜˋ*) Im comfortable in W2I /whisper to interact, I get somehow scared.. dont ask me why, cuz I have no idea as well... •́︿•̀
+I like making friends, thru online especially! But my weakness is that I barely know how to communicate... mostly I would keep quiet until sum1 interacts with me. I'm friendly, and I get along easily! Int with me first tho, I'm very shy...(*ˊᗜˋ*) Im comfortable in W2I /whisper to interact, I get somehow scared.. dont ask me why, cuz I have no idea as well... •́︿•̀
 
 I LOVE cuddling!!! Especially with friends, pls dont be afraid to come and cuddle with me, i dont mind (*ˊᗜˋ*). If I'm cuddling win sum1 else (usually my friends) dont be shy to cud along! ^_^ . When I see one of my friends cuddling with sum1 else, I mostly dont cuddle with them even though I really want to. I get super comfortable with people befriending me already >_< . But usually, im the one who's befriending them, I ask first if I can add them (thats why I'm lonely and having only 21 friends) Unlike before, I used to add ppl immediately. I can't do that anymore cuz its somehow embrassing and trespassing their boundaries (since I'm also growing up..) 
 
