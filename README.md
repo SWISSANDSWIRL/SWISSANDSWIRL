@@ -118,15 +118,15 @@ https://pixelenx.atabook.org/
 
 ╔═══════ ೋღ ✦ ღೋ ═══════╗
 𝐌𝐘𝐁𝐈𝐀𝐒𝐄𝐃 𝐒𝐌𝐆𝟒 / 𝐂𝐀𝐕 𝐂𝐇𝐀𝐑𝐀𝐂𝐓𝐄𝐑𝐒 !! 
-(𝙢𝙤𝙧𝙚 𝙬𝙞𝙡𝙡 𝙘𝙤𝙢𝙚 𝙨𝙤𝙤𝙣) 
+(𝙢𝙤𝙧𝙚 𝙬𝙞𝙡𝙡 𝙘𝙤𝙢𝙚 𝙨𝙤𝙤𝙣, 𝙞𝙣 𝙙𝙞𝙛𝙛 𝙛𝙖𝙣𝙙𝙤𝙢𝙨 ^_^) 
  <img  width="736" height="699" alt="fbc128d90b3966c13b74dd79877610a8" src="https://github.com/user-attachments/assets/9e6ee1cd-e3d3-4f7a-bbd0-d917a08339f8" />
 
  ❥𝑲𝒂𝒓𝒆𝒏 / 𝑲𝒂𝒕𝒂𝒏𝒂 ♡♡
  <br><br>
 <img width="736" height="736" alt="0b5af10b5c1d591cef6a69cbc76d8881" src="https://github.com/user-attachments/assets/1b43d89c-b739-4ddc-832f-e2b589204da0" />
-❥𝐾𝑎𝑡𝑖𝑒 𝐾𝑎𝑡𝑝ℎ𝑖𝑠ℎ ♡♡
+❥𝑲𝒂𝒕𝒊𝒆 𝑲𝒂𝒕𝒑𝒉𝒊𝒔𝒉 ♡♡
 <br><br>
 <img width="736" height="588" alt="7730217ca6efcf31c92963bbd4c620f2" src="https://github.com/user-attachments/assets/0bae64d6-f0bd-4870-af97-56096c3f19bc" />
-❥𝑀𝑅. 𝑊𝑃𝑁𝑍 ♡♡
+❥𝑴𝒓.𝑾𝑷𝑵𝒁 ♡♡
 <br><br>
 ╚═══════ ೋღ ✦ ღೋ ═══════╝
