@@ -43,7 +43,7 @@ I don't have any yumes btw ꈍ◡ꈍ Don't slime me but on my opinion... I find 
 DNC pls! Be creative, you have your own art. Copying leads to nothing but guilt when you realize it's bad. 
 
 I sleep very late -_- (4am I remembered-) So I'm active at night and midnight ꈍ◡ꈍ. 
-I have strict parents, so I won't be that active in te day and afternoon.. but I spend a lot of time in screen. I would go AFK cuz my mom gives me orders time to time. I also go AFK in doing some things for school (technically my leadership award, which I was forced to..) But you can see me active anytime one PT! ^_^
+I have strict parents, so I won't be that active in the day and afternoon.. but I spend a lot of time in screen. I would go AFK cuz my mom gives me orders time to time. I also go AFK in doing some things for school (technically my leadership award, which I was forced to..) But you can see me active anytime one PT! ^_^
 
 ꒷︶꒷꒥꒷‧₊˚꒷︶꒷꒥꒷‧₊˚꒷︶꒷꒥꒷‧₊˚꒷︶꒷꒥꒷‧₊˚꒷︶꒷꒥꒷‧
 
