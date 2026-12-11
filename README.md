@@ -121,9 +121,18 @@ https://pixelenx.atabook.org/
 </details>
 
 ╔═══════ ೋღ ✦ ღೋ ═══════╗
-<img align=left src="7730217ca6efcf31c92963bbd4c620f2.jpg" width="100">
-
-
-(𝙢𝙤𝙧𝙚 𝙬𝙞𝙡𝙡 𝙘𝙤𝙢𝙚 𝙨𝙤𝙤𝙣, 𝙞𝙣 𝙙𝙞𝙛𝙛 𝙛𝙖𝙣𝙙𝙤𝙢𝙨 ^_^) 
- 
+<table>
+  <tr>
+    <td>
+      <img src="7730217ca6efcf31c92963bbd4c620f2.jpg" width="100"><br>
+      <img src="fbc128d90b3966c13b74dd79877610a8.jpg" width="100">
+    </td>
+    <td valign="top">
+     ❥ 𝙈𝙍.𝙒𝙋𝙉𝙕 ♡<br><br><br>
+     ❥ 𝙆𝙖𝙧𝙚𝙣 / 𝙆𝙖𝙩𝙖𝙣𝙖 𝙆𝙖𝙩𝙥𝙝𝙞𝙨𝙝 ♡   </td>
+  </tr>
+</table>
 ╚═══════ ೋღ ✦ ღೋ ═══════╝
+
+
+ 
