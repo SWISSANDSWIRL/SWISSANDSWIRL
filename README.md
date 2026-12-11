@@ -37,10 +37,14 @@ I LOVE cuddling!!! Especially with friends, pls dont be afraid to come and cuddl
 
 My personality type is 𝙄𝙎𝙁𝙋.  I don't like chatting that much, but I force myself anyway. Dw, I'm super used to it. Pls don't be rude, lash out on me, and more. I'm very sensitive and it triggers me A LOT. Even though I have anger issues..and mood swings pls try to communicate with caution. 
 
+It's ironic how I don't want ppl to be rude towards me, but I'm quite rude. Some say I'm very friendly (im just friendly, not VERY friendly, keep that in mind.) But it's rare to see me chat rudely (mostly I'm in a good mood that's why.) I only become rude if I'm on my period, mood swings, pain and etc.., 
+
 I don't enjoy going out, but with friends... sure! I'd rather stay at home tbh, when my sister goes to practice or going to the mall like that. 
 
 I don't have any yumes btw ꈍ◡ꈍ Don't slime me but on my opinion... I find it unusual to ship canon x oc (sorry.. •́︿•̀) 
 DNC pls! Be creative, you have your own art. Copying leads to nothing but guilt when you realize it's bad. 
+
+You can take inspo of my pony, but only when I give you my 𝙥𝙚𝙧𝙢𝙞𝙨𝙨𝙞𝙤𝙣. Pls ask me first, when I say no, its a 𝙣𝙤. Dont force me to say 'yes'. 
 
 I sleep very late -_- (4am I remembered-) So I'm active at night and midnight ꈍ◡ꈍ. 
 I have strict parents, so I won't be that active in the day and afternoon.. but I spend a lot of time in screen so you can see me everyday actually (I break my mom's rules hehe). I would go AFK cuz my mom gives me orders time to time. I also go AFK in doing some things for school (technically my leadership award, which I was forced to..) But you can see me active anytime one PT! ^_^
