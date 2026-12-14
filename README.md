@@ -20,15 +20,16 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Fictokin!" alt=Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Fictokin!" alt="Typing SVG" />
+
+<img src="d6acec00eb3be7124afa24b086836a22.jpg"> <div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=I+Love+My+Pookies! " alt="Typing SVG" />
 </div>
-
-<br><br>
-
+<br>
 <div align="center">ᴄʟɪᴄᴋ ᴛʜᴇ ᴜɴᴅᴇʀʟɪɴᴇᴅ ᴛᴇxᴛs
 <br> <br>
-<div align="center">↠ⁿᵉˣᵗ ˢᵒⁿᵍ ↺ ʳᵉᵖᵉᵃᵗ ⊜ ᵖᵃᵘˢᵉ
-<br><br>
+
 <br>
 
 
@@ -131,18 +132,7 @@ https://pixelenx.atabook.org/
 <br><br>
 </details>
 
-╔═══════ ೋღ ✦ ღೋ ═══════╗
-<table>
-  <tr>
-    <td>
-      <img src="7730217ca6efcf31c92963bbd4c620f2.jpg" width="100"><br>
-      <img src="fbc128d90b3966c13b74dd79877610a8.jpg" width="100">
-    </td>
-    <td valign="top">
-     ❥ 𝙈𝙍.𝙒𝙋𝙉𝙕 ♡<br><br><br>
-     ❥ 𝙆𝙖𝙧𝙚𝙣 / 𝙆𝙖𝙩𝙖𝙣𝙖 𝙆𝙖𝙩𝙥𝙝𝙞𝙨𝙝 ♡   </td>
-  </tr>
-</table>
+
 ╚═══════ ೋღ ✦ ღೋ ═══════╝
 
 
