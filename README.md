@@ -7,23 +7,22 @@
 
 <div align="center">
   <br><br>
-  <h3>Now loading. . .</h3>
+  <h3>𝑵𝒐𝒘 𝑳𝒐𝒂𝒅𝒊𝒏𝒈. . .</h3>
 </div>
 
-
-<br><br>↷✦; w e l c o m e ❞
 <br><br>
 
 <img src="811f2b7930dd283dd1928f22744d5443.jpg"> <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Sylveon+My+Beloved" alt="Typing SVG" />
 </div>
 
+<img src="772ba5cfc26590c499567bf1e9b828b2.jpg" width="200" />
+<br>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Fictokin!" alt=Typing SVG" />
 </div>
 
-  
-</div>
-
-  
 <br><br>
 
 <div align="center">ᴄʟɪᴄᴋ ᴛʜᴇ ᴜɴᴅᴇʀʟɪɴᴇᴅ ᴛᴇxᴛs
