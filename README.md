@@ -38,7 +38,7 @@
 <br><br>
 ⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘
 
-<br><br>
+<br>
 
 
 <div align="center"><details><summary><ins> ❥𝘼𝙡𝙡 𝙖𝙗𝙤𝙪𝙩 𝙢𝙚! >_< </ins></summary>
