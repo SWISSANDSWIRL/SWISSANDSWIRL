@@ -1,4 +1,6 @@
 ❥𝑷𝑰𝑿𝑬𝑳 / 𝑷𝑰𝑿𝑬𝑳𝑬𝑵𝑿🔪🍰
+
+<img src="Screenshot_20261202-175342_Cookie Run Kingdom.jpg" > 
 <div align="center"><br><br>⋘ 𝑙𝑜𝑎𝑑𝑖𝑛𝑔 𝑑𝑎𝑡𝑎... ⋙
 
 <div align="center"><br><br>𝐍𝐨𝐰 𝐥𝐨𝐚𝐝𝐢𝐧𝐠. . .
