@@ -2,13 +2,19 @@
 
 <img src="Screenshot_20261202-175342_Cookie Run Kingdom.jpg" > 
 
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Loading+data..." alt="Typing SVG" >
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=1E90FF&center=true&vCenter=true&width=435&lines=Loading+data..." alt="Typing SVG" >
 <div align="center">
-
-<div align="center">
-  <br><br>
-  <h3>𝑵𝒐𝒘 𝑳𝒐𝒂𝒅𝒊𝒏𝒈. . .</h3>
+<img src="d4c2a4d25678f54a0e91256fd6da1c61.jpg" width="250" />
+<br>
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=8F00FF&center=true&vCenter=true&width=435&lines=Fictokin!" alt="Typing SVG" />
 </div>
+
+╔═══════ ೋღ ꨄ ღೋ ═══════╗
+<div align="center">
+  <h3>𝑺𝒄𝒓𝒐𝒍𝒍 𝑫𝒐𝒘𝒏 𝑭𝒐𝒓 𝑰𝒏𝒇𝒐. . .</h3>
+</div>
+╚═══════ ೋღ ꨄ ღೋ ═══════╝
+
 
 <br><br>
 
@@ -16,6 +22,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Sylveon+My+Beloved" alt="Typing SVG" />
 </div>
 
+<div align="center">
 <img src="772ba5cfc26590c499567bf1e9b828b2.jpg" width="200" />
 <br>
 
@@ -27,10 +34,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=I+Love+My+Pookies! " alt="Typing SVG" />
 </div>
 <br>
-<div align="center">ᴄʟɪᴄᴋ ᴛʜᴇ ᴜɴᴅᴇʀʟɪɴᴇᴅ ᴛᴇxᴛs
-<br> <br>
+<div align="center"> 𝘾𝙡𝙞𝙘𝙠 𝙩𝙝𝙚 𝙪𝙣𝙙𝙚𝙧𝙡𝙞𝙣𝙚𝙙 𝙬𝙤𝙧𝙙𝙨  
+<br><br>
+⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘‿↗⁀↘
 
-<br>
+<br><br>
 
 
 <div align="center"><details><summary><ins> ❥𝘼𝙡𝙡 𝙖𝙗𝙤𝙪𝙩 𝙢𝙚! >_< </ins></summary>
