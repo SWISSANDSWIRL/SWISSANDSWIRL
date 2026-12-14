@@ -1,15 +1,28 @@
 ❥𝑷𝑰𝑿𝑬𝑳 / 𝑷𝑰𝑿𝑬𝑳𝑬𝑵𝑿🔪🍰
 
 <img src="Screenshot_20261202-175342_Cookie Run Kingdom.jpg" > 
-<div align="center"><br><br>⋘ 𝑙𝑜𝑎𝑑𝑖𝑛𝑔 𝑑𝑎𝑡𝑎... ⋙
 
-<div align="center"><br><br>𝐍𝐨𝐰 𝐥𝐨𝐚𝐝𝐢𝐧𝐠. . .
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Loading+data..." alt="Typing SVG" >
+<div align="center">
+
+<div align="center">
+  <br><br>
+  <h3>Now loading. . .</h3>
+</div>
+
 
 <br><br>↷✦; w e l c o m e ❞
 <br><br>
 
-<div align="center">ᴠᴏʟᴜᴍᴇ : 
-▮▮▮▮▮▮▯▯▯
+<img src="811f2b7930dd283dd1928f22744d5443.jpg"> <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Sylveon+My+Beloved" alt="Typing SVG" />
+</div>
+
+</div>
+
+  
+</div>
+
   
 <br><br>
 
