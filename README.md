@@ -2,9 +2,9 @@
 
 <img src="28b8520f52a9e249570769b9626b9705.jpg" > 
 
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Loading+data..." alt="Typing SVG" >
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Stocking+My+Beloved" alt="Typing SVG" >
 <div align="center">
-<img src="" width="250" />
+<img src="ece7d94fc0f21c44dda2b61529f6c36b.jpg" width="200" />
 <br>
   <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Fictokin!" alt="Typing SVG" />
 </div>
