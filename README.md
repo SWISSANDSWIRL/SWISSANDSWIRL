@@ -32,7 +32,7 @@
 
 <img src="d6acec00eb3be7124afa24b086836a22.jpg"> <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=I+Love+My+Pookies! " alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Color+my+tree" alt="Typing SVG" />
 </div>
 <br>
 <div align="center"> 𝘾𝙡𝙞𝙘𝙠 𝙩𝙝𝙚 𝙪𝙣𝙙𝙚𝙧𝙡𝙞𝙣𝙚𝙙 𝙬𝙤𝙧𝙙𝙨  
