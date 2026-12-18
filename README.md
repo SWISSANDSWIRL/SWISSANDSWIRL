@@ -9,6 +9,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Fictokin!" alt="Typing SVG" />
 </div>
 <img src="c0d398c50d1539f6c7ad6315d519c4fd.jpg" />
+<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Sign+ata" alt="Typing SVG" />
 
 ╔═══════ ೋღ ꨄ ღೋ ═══════╗
 <div align="center">
