@@ -10,12 +10,14 @@
 </div>
 <img src="c0d398c50d1539f6c7ad6315d519c4fd.jpg" />
 <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Sign+ata" alt="Typing SVG" />
-
+<div align="center"
+  
 ╔═══════ ೋღ ꨄ ღೋ ═══════╗
 <div align="center">
   <h3>𝑺𝒄𝒓𝒐𝒍𝒍 𝑫𝒐𝒘𝒏 𝑭𝒐𝒓 𝑰𝒏𝒇𝒐. . .</h3>
 </div>
 ╚═══════ ೋღ ꨄ ღೋ ═══════╝
+<div align="center"
 
 
 <br><br>
