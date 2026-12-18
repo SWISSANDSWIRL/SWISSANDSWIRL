@@ -4,7 +4,7 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Loading+data..." alt="Typing SVG" >
 <div align="center">
-<img src="d4c2a4d25678f54a0e91256fd6da1c61.jpg" width="250" />
+<img src="" width="250" />
 <br>
   <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=32&pause=1000&color=FFB7C5&center=true&vCenter=true&width=435&lines=Fictokin!" alt="Typing SVG" />
 </div>
