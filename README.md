@@ -1,6 +1,6 @@
 ❥𝑷𝑰𝑿𝑬𝑳 / 𝑷𝑰𝑿𝑬𝑳𝑬𝑵𝑿🔪🍰
 
-<img src="Screenshot_20261202-175342_Cookie Run Kingdom.jpg" > 
+<img src="28b8520f52a9e249570769b9626b9705.jpg" > 
 
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=89CFF0&center=true&vCenter=true&width=435&lines=Loading+data..." alt="Typing SVG" >
 <div align="center">
