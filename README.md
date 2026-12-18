@@ -50,22 +50,22 @@
 
 
 
-✦HEYAA!! I'm Pixel, well my nickname.. I'm not comfortable sharing personal information (my real name and age) sorry about that •́︿•̀ 
+✦HEYAA!! I'm Pixel, I'm not comfortable sharing personal information (my real name and age) sorry about that •́︿•̀ 
 
 Born and raised in Philippines 🇵🇭 
 Mabuhay! 
 
 I like making friends, thru online especially! But my weakness is that I barely know how to communicate... mostly I would keep quiet until sum1 interacts with me. I'm friendly, and I get along easily! Int with me first tho, I'm very shy...(*ˊᗜˋ*) Im comfortable in W2I /whisper to interact, I get somehow scared.. dont ask me why, cuz I have no idea as well... •́︿•̀
 
-I LOVE cuddling!!! Especially with friends, pls dont be afraid to come and cuddle with me, i dont mind (*ˊᗜˋ*). If I'm cuddling win sum1 else (usually my friends) dont be shy to cud along! ^_^ . When I see one of my friends cuddling with sum1 else, I mostly dont cuddle with them even though I really want to. I get super comfortable with people befriending me already >_< . But usually, im the one who's befriending them, I ask first if I can add them (thats why I'm lonely and having only 21 friends) Unlike before, I used to add ppl immediately. I can't do that anymore cuz its somehow embrassing and trespassing their boundaries (since I'm also growing up..) 
+I LOVE cuddling!!! Especially with friends, pls dont be afraid to come and cuddle with me, i dont mind (*ˊᗜˋ*). If I'm cuddling win sum1 else (usually my friends) dont be shy to cud along! ^_^ . When I see one of my friends cuddling with sum1 else, I mostly dont cuddle with them even though I really want to. I get super comfortable with people befriending me already >_< . But usually, im the one who's befriending them, I ask first if I can add them (thats why I'm lonely and having only 22 friends) Unlike before, I used to add ppl immediately. I can't do that anymore cuz its somehow embrassing and somehow not respecting their boundaries.. 
 
-My personality type is 𝙄𝙎𝙁𝙋.  I don't like chatting that much, but I force myself anyway. Dw, I'm super used to it. Pls don't be rude, lash out on me, and more. I'm very sensitive and it triggers me A LOT. Even though I have anger issues..and mood swings pls try to communicate with caution. 
+My personality type is 𝙄𝙎𝙁𝙋.  I don't like chatting that much, but I force myself anyway. Dw, I'm super used to it. Pls don't be rude, lash out on me, and more. I'm very sensitive and it triggers me A LOT. Even though I have anger issues..and mood swings, pls try to communicate with caution. 
 
 It's ironic how I don't want ppl to be rude towards me, but I'm quite rude. Some say I'm very friendly (im just friendly, not VERY friendly, keep that in mind.) But it's rare to see me chat rudely (mostly I'm in a good mood that's why.) I only become rude if I'm on my period, mood swings, pain and etc.., 
 
-I don't enjoy going out, but with friends... sure! I'd rather stay at home tbh, when my sister goes to practice or going to the mall like that. 
+I don't enjoy going out, but I go out when I get forced. I'd rather stay at home tbh, watch TV, sleeping etc.. 
 
-I don't have any yumes btw ꈍ◡ꈍ Don't slime me but on my opinion... I find it unusual to ship canon x oc (sorry.. •́︿•̀) 
+I don't have any yumes btw ꈍ◡ꈍ Don't slime me but in my opinion... I find it unusual to ship canon x oc (sorry.. •́︿•̀) 
 DNC pls! Be creative, you have your own art. Copying leads to nothing but guilt when you realize it's bad. 
 
 You can take inspo of my pony, but only when I give you my 𝙥𝙚𝙧𝙢𝙞𝙨𝙨𝙞𝙤𝙣. Pls ask me first, when I say no, its a 𝙣𝙤. Dont force me to say 'yes'. 
@@ -89,16 +89,18 @@ I have strict parents, so I won't be that active in the day and afternoon.. but 
 
 
 
-✦𝙎𝙪𝙞𝙘𝙞𝙙𝙖𝙡, 𝙝𝙖𝙫𝙞𝙣𝙜 𝙥𝙧𝙤𝙗𝙡𝙚𝙢𝙨 𝙬𝙞𝙩𝙝 𝙛𝙖𝙢𝙞𝙡𝙮, 𝙛𝙧𝙞𝙚𝙣𝙙𝙨 𝙖𝙣𝙙 𝙘𝙡𝙖𝙨𝙨𝙢𝙖𝙩𝙚𝙨. 𝙃𝙖𝙫𝙞𝙣𝙜 𝙩𝙧𝙖𝙪𝙢𝙖 𝙛𝙧𝙤𝙢 𝙨𝙘𝙝𝙤𝙤𝙡 𝙖𝙣𝙙 𝙚𝙫𝙚𝙧𝙮 𝙙𝙖𝙮 𝙩𝙖𝙧𝙜𝙚𝙩 𝙗𝙮 𝙘𝙡𝙖𝙨𝙨𝙢𝙖𝙩𝙚𝙨 (𝙩𝙝𝙚 𝙨𝙝𝙞𝙥 𝙖𝙣𝙙 𝙨𝙩𝙪𝙛𝙛). 𝘼𝙡𝙨𝙤 𝙝𝙖𝙫𝙞𝙣𝙜 𝙨𝙤𝙘𝙞𝙖𝙡 𝙖𝙣𝙭𝙞𝙚𝙩𝙮, 𝙥𝙖𝙧𝙖𝙣𝙤𝙞𝙖, 𝙞𝙣𝙨𝙤𝙢𝙞𝙖, 𝙊𝘾𝘿, 𝙖𝙣𝙜𝙚𝙧 𝙞𝙨𝙨𝙪𝙚𝙨, 𝙗𝙞𝙥𝙤𝙡𝙖𝙧 𝙙𝙞𝙨𝙤𝙧𝙙𝙚𝙧. 
+✦𝙎𝙪𝙞𝙘𝙞𝙙𝙖𝙡, 𝙝𝙖𝙫𝙞𝙣𝙜 𝙥𝙧𝙤𝙗𝙡𝙚𝙢𝙨 𝙬𝙞𝙩𝙝 𝙛𝙖𝙢𝙞𝙡𝙮, 𝙛𝙧𝙞𝙚𝙣𝙙𝙨 𝙖𝙣𝙙 𝙘𝙡𝙖𝙨𝙨𝙢𝙖𝙩𝙚𝙨. 𝙃𝙖𝙫𝙞𝙣𝙜 𝙩𝙧𝙖𝙪𝙢𝙖 𝙛𝙧𝙤𝙢 𝙨𝙘𝙝𝙤𝙤𝙡 𝙖𝙣𝙙 𝙚𝙫𝙚𝙧𝙮 𝙙𝙖𝙮 𝙩𝙖𝙧𝙜𝙚𝙩 𝙗𝙮 𝙘𝙡𝙖𝙨𝙨𝙢𝙖𝙩𝙚𝙨 (𝙩𝙝𝙚 𝙨𝙝𝙞𝙥𝙥𝙞𝙣𝙜 𝙖𝙣𝙙 𝙨𝙩𝙪𝙛𝙛). 𝘼𝙡𝙨𝙤 𝙝𝙖𝙫𝙞𝙣𝙜 𝙨𝙤𝙘𝙞𝙖𝙡 𝙖𝙣𝙭𝙞𝙚𝙩𝙮, 𝙥𝙖𝙧𝙖𝙣𝙤𝙞𝙖, 𝙞𝙣𝙨𝙤𝙢𝙞𝙖, 𝙊𝘾𝘿, 𝙖𝙣𝙜𝙚𝙧 𝙞𝙨𝙨𝙪𝙚𝙨, 𝙗𝙞𝙥𝙤𝙡𝙖𝙧 𝙙𝙞𝙨𝙤𝙧𝙙𝙚𝙧. 
 
 Dont be rude. 
 It makes me uncomfortable and will dislike you immediately, I don't tolerate disrespectful comments or jokes. 
 
 Jokes are okay unless if it includes harm, harshful words, racsim, suicidal homophobia, Zoophilia, Paedophilia, sexual or vulgar and etc.. I will immediately dislike you. Dont come near when you do jokes like these. 
 
-Making fun or cyberbullying. Why be a bully when you can be a buddy? Pls dont make fun of my friends or even me. Like I said, I will immediately dislike you. 
+Basic 𝘿𝙉𝙄 : Darkshippers + Proshippers.
 
-DNC and IWC. (Do not copy and Interact wit caution). 
+Do not make fun or cyberbully. Why be a bully when you can be a buddy? Pls dont make fun of my friends or even me. Like I said, I will immediately dislike you. 
+
+DNC and IWC. (Do not copy not Interact with caution). 
 
 I don't like fake friends. Ty for understanding. ^^ ♥︎
 
