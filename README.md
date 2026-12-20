@@ -59,6 +59,8 @@ I like making friends, thru online especially! But my weakness is that I barely 
 
 I LOVE cuddling!!! Especially with friends, pls dont be afraid to come and cuddle with me, i dont mind (*ˊᗜˋ*). If I'm cuddling win sum1 else (usually my friends) dont be shy to cud along! ^_^ . When I see one of my friends cuddling with sum1 else, I mostly dont cuddle with them even though I really want to. I get super comfortable with people befriending me already >_< . But usually, im the one who's befriending them, I ask first if I can add them (thats why I'm lonely and having only 22 friends) Unlike before, I used to add ppl immediately. I can't do that anymore cuz its somehow embrassing and somehow not respecting their boundaries.. 
 
+When I cover you / your pony it means I'm very comfortable with you  !! If I move lot or change positions when cuddling, it also means I'm very comfortable with you so I hope you didnt thought it wrong ^_^
+
 My personality type is 𝙄𝙎𝙁𝙋.  I don't like chatting that much, but I force myself anyway. Dw, I'm super used to it. Pls don't be rude, lash out on me, and more. I'm very sensitive and it triggers me A LOT. Even though I have anger issues..and mood swings, pls try to communicate with caution. 
 
 It's ironic how I don't want ppl to be rude towards me, but I'm quite rude. Some say I'm very friendly (im just friendly, not VERY friendly, keep that in mind.) But it's rare to see me chat rudely (mostly I'm in a good mood that's why.) I only become rude if I'm on my period, mood swings, pain and etc.., 
