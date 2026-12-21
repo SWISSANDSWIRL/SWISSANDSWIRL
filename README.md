@@ -1,4 +1,5 @@
-❥𝑷𝑰𝑿𝑬𝑳 / 𝑷𝑰𝑿𝑬𝑳𝑬𝑵𝑿🔪🍰
+<img src="7df92cd9ebecc7370ada952f7e8f97d5.jpg" >
+
 
 <img src="28b8520f52a9e249570769b9626b9705.jpg" > 
 
@@ -149,7 +150,7 @@ https://pixelenx.atabook.org/
 </details>
 
 
-╚═══════ ೋღ ✦ ღೋ ═══════╝
+<img src="c66921f7087ffd9028c9cc314b5ad780.jpg" >
 
 
  
