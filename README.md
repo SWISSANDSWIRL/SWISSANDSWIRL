@@ -98,7 +98,7 @@ It makes me uncomfortable and will dislike you immediately, I don't tolerate dis
 
 Jokes are okay unless if it includes harm, harshful words, racsim, suicidal homophobia, Zoophilia, Paedophilia, sexual or vulgar and etc.. I will immediately dislike you. Dont come near when you do jokes like these. 
 
-Basic 𝘿𝙉𝙄 : Darkshippers + Proshippers.
+Basic 𝘿𝙉𝙄 : Darkshippers + Proshippers, racist, sexist, homophobic etc.., 
 
 Do not make fun or cyberbully. Why be a bully when you can be a buddy? Pls dont make fun of my friends or even me. Like I said, I will immediately dislike you. 
 
