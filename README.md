@@ -51,7 +51,9 @@
 
 
 
-✦HEYAA!! I'm Pixel, I'm not comfortable sharing personal information (my real name and age) sorry about that •́︿•̀ 
+✦HEYAA!! I'm Pixel, I'm not comfortable sharing personal information (my real name and age) sorry about that •́︿•̀
+
+Nicknames: Pixel/Swiss/Swirl
 
 Born and raised in Philippines 🇵🇭 
 Mabuhay! 
@@ -100,6 +102,8 @@ It makes me uncomfortable and will dislike you immediately, I don't tolerate dis
 Jokes are okay unless if it includes harm, harshful words, racsim, suicidal homophobia, Zoophilia, Paedophilia, sexual or vulgar and etc.. I will immediately dislike you. Dont come near when you do jokes like these. 
 
 Basic 𝘿𝙉𝙄 : Darkshippers + Proshippers, racist, sexist, homophobic etc.., 
+
+above 13 : 𝙄𝙒𝙀𝘾
 
 Do not make fun or cyberbully. Why be a bully when you can be a buddy? Pls dont make fun of my friends or even me. Like I said, I will immediately dislike you. 
 
