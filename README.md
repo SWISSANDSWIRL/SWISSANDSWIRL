@@ -55,6 +55,8 @@
 
 Nicknames: Pixel/Swiss/Swirl
 
+I'm officially a Demigirl! (She / they pronouns) ^_^
+
 Born and raised in Philippines 🇵🇭 
 Mabuhay! 
 
