@@ -98,6 +98,8 @@ I have strict parents, so I won't be that active in the day and afternoon.. but 
 
 ✦𝙎𝙪𝙞𝙘𝙞𝙙𝙖𝙡, 𝙝𝙖𝙫𝙞𝙣𝙜 𝙥𝙧𝙤𝙗𝙡𝙚𝙢𝙨 𝙬𝙞𝙩𝙝 𝙛𝙖𝙢𝙞𝙡𝙮, 𝙛𝙧𝙞𝙚𝙣𝙙𝙨 𝙖𝙣𝙙 𝙘𝙡𝙖𝙨𝙨𝙢𝙖𝙩𝙚𝙨. 𝙃𝙖𝙫𝙞𝙣𝙜 𝙩𝙧𝙖𝙪𝙢𝙖 𝙛𝙧𝙤𝙢 𝙨𝙘𝙝𝙤𝙤𝙡 𝙖𝙣𝙙 𝙚𝙫𝙚𝙧𝙮 𝙙𝙖𝙮 𝙩𝙖𝙧𝙜𝙚𝙩 𝙗𝙮 𝙘𝙡𝙖𝙨𝙨𝙢𝙖𝙩𝙚𝙨 (𝙩𝙝𝙚 𝙨𝙝𝙞𝙥𝙥𝙞𝙣𝙜 𝙖𝙣𝙙 𝙨𝙩𝙪𝙛𝙛). 𝘼𝙡𝙨𝙤 𝙝𝙖𝙫𝙞𝙣𝙜 𝙨𝙤𝙘𝙞𝙖𝙡 𝙖𝙣𝙭𝙞𝙚𝙩𝙮, 𝙥𝙖𝙧𝙖𝙣𝙤𝙞𝙖, 𝙞𝙣𝙨𝙤𝙢𝙞𝙖, 𝙊𝘾𝘿, 𝙖𝙣𝙜𝙚𝙧 𝙞𝙨𝙨𝙪𝙚𝙨, 𝙗𝙞𝙥𝙤𝙡𝙖𝙧 𝙙𝙞𝙨𝙤𝙧𝙙𝙚𝙧. 
 
+✦𝙄𝙒𝙀𝘾. 𝙑𝙚𝙧𝙮 𝙨𝙩𝙧𝙚𝙨𝙨𝙚𝙙, 𝙪𝙥𝙨𝙚𝙩, 𝙝𝙚𝙖𝙡𝙞𝙣𝙜 𝙛𝙧𝙤𝙢 𝙢𝙮 𝙗𝙧𝙚𝙖𝙠𝙙𝙤𝙬𝙣. 𝙎𝙩𝙞𝙡𝙡 𝙞𝙣𝙩 𝙖𝙣𝙙 𝙘+𝙝. 
+
 Dont be rude. 
 It makes me uncomfortable and will dislike you immediately, I don't tolerate disrespectful comments or jokes. 
 
@@ -109,7 +111,7 @@ above 13 : 𝙄𝙒𝙀𝘾
 
 Do not make fun or cyberbully. Why be a bully when you can be a buddy? Pls dont make fun of my friends or even me. Like I said, I will immediately dislike you. 
 
-DNC and IWC. (Do not copy not Interact with caution). 
+DNC and IWEC. (Do not copy and Interact extreme with caution). 
 
 I don't like fake friends. Ty for understanding. ^^ ♥︎
 
